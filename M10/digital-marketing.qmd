@@ -9,51 +9,34 @@ These projects show how I translate audience needs and business goals into conte
 
 ## CPP Farm Store e-commerce project
 
-**Tools:** Shopify, Google Merchant Center, GA4  
-**Focus:** E-commerce setup and digital measurement
-
-I helped develop a Shopify prototype for the Cal Poly Pomona Farm Store and worked with Google Merchant Center and GA4 concepts. The project connected product presentation, online-store structure, and measurement planning.
-
-### What it demonstrates
-
-- Organizing products and information for an online shopping experience
-- Connecting e-commerce work with product visibility and measurement
-- Considering how navigation and product content affect the customer journey
-- Using analytics tools to support future optimization
+- **Project goal:** Build an e-commerce experience that makes Farm Store products easier to discover and understand online.
+- **What I worked on:** Helped develop the Shopify prototype, organized product information, and connected the store structure with customer-journey and measurement considerations.
+- **Tools and platforms:** Shopify, Google Merchant Center, and GA4.
+- **Skills demonstrated:** E-commerce organization, product presentation, website navigation, digital measurement planning, and customer-journey thinking.
+- **Project value:** Created a foundation for presenting products online and measuring how visitors interact with the store.
 
 ## Golf Lab Performance marketing plan
 
-**Focus:** Positioning, audience, competitive review, and social media action plan
-
-Golf Lab Performance offers technology-supported coaching through six indoor practice bays, personalized instruction, and practice memberships. Our work examined how the business could communicate its value and use social media more deliberately.
-
-### My contributions
-
-- Developed SWOT and positioning material
-- Examined the customer profile and geographic market
-- Reviewed Instagram, Facebook, TikTok, and YouTube activity
-- Helped create social media objectives, content ideas, and platform recommendations
-- Compared the introductory offer and service model with competitors
-
-### Strategic takeaway
-
-The strongest content opportunity was to show the coaching process and measurable improvement, making the technology and personalized instruction easier to understand.
+- **Project goal:** Build a complete marketing plan that clarifies the business's audience, positioning, competitive value, and social media direction.
+- **What I built:** Completed the full marketing plan, including the SWOT analysis, market segmentation and targeting, positioning, competitor review, social media audit, objectives, recommended platforms, content types, and action plan.
+- **Business context:** Golf Lab Performance provides technology-supported coaching through six indoor practice bays, personalized instruction, introductory evaluations, and practice memberships.
+- **Skills demonstrated:** Marketing strategy, customer analysis, positioning, competitive analysis, social media planning, content strategy, and presentation development.
+- **Project value:** Recommended content that shows the coaching process, technology, and measurable improvement so prospective customers can better understand the service.
 
 ## HoopTicket College content and outreach
 
-**Role:** Sales representative and content contributor  
-**Focus:** Player acquisition, social content, and relationship management
+- **Project goal:** Generate interest from players and families and guide qualified athletes toward the Player Form and onboarding process.
+- **What I worked on:** Developed Instagram content, promotional messaging, short-form video concepts, player outreach, follow-up communication, and onboarding support.
+- **Tools and channels:** Instagram, short-form video, direct outreach, CRM and lead tracking, and the Player Form.
+- **Skills demonstrated:** Content planning, lead generation, relationship management, calls to action, athlete communication, and coordination with recruiting leadership.
+- **Project value:** Helped create a clearer path from social content and outreach to player inquiries and onboarding.
 
-For HoopTicket College, I support player outreach and content designed to move interested athletes toward the Player Form and onboarding process.
+## Restaurant at Kellogg Ranch digital marketing review
 
-- Instagram content and promotional messaging
-- Short-form video concepts for players and families
-- Athlete outreach, follow-up, and onboarding coordination
-- Lead tracking and communication with recruiting leadership
-- Calls to action guiding athletes to the Player Form
-
-## Restaurant at Kellogg Ranch digital channels
-
-My culminating experience project also reviews how RKR uses its website, newsletter, and social media. This connects Instagram content decisions with the wider customer journey from awareness to reservation consideration.
+- **Project goal:** Understand how RKR's digital channels support customer awareness and reservation consideration.
+- **What I worked on:** Reviewed the website, newsletter, Instagram activity, competitive environment, target market, digital channels, and weaknesses in the current marketing approach.
+- **Channels examined:** Website, newsletter, Instagram, Facebook, and reservation-related touchpoints.
+- **Skills demonstrated:** Digital-channel analysis, competitive review, customer-journey thinking, SWOT analysis, content evaluation, and client communication.
+- **Project value:** Connected Instagram recommendations with the wider customer journey instead of evaluating engagement as an isolated number.
 
 [See the RKR analytics project](marketing-analytics.qmd#rkr-instagram-content--engagement)
