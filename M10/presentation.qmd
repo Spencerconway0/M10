@@ -1,0 +1,116 @@
+---
+title: "What Should RKR Post Next?"
+subtitle: "Instagram Content & Engagement Analysis"
+author: "Spencer Conway"
+institute: "Cal Poly Pomona · M.S. Digital Marketing"
+format:
+  revealjs:
+    theme: simple
+    transition: fade
+    background-transition: fade
+    slide-number: true
+    progress: true
+    controls: true
+    menu: true
+    center: false
+    width: 1280
+    height: 720
+    margin: 0.08
+    embed-resources: true
+    title-slide-attributes:
+      data-background-color: "#123e35"
+    include-in-header:
+      text: |
+        <style>
+        :root { --r-main-font: Arial, sans-serif; --r-heading-font: Arial, sans-serif; --r-main-color: #25352f; --r-heading-color: #123e35; --r-link-color: #246450; }
+        .reveal h1 { font-size: 2.25em; font-weight: 700; }
+        .reveal h2 { font-size: 1.45em; font-weight: 700; border-bottom: 5px solid #c5a65a; padding-bottom: 18px; margin-bottom: 32px; }
+        .reveal p, .reveal li { line-height: 1.4; }
+        .reveal li { margin-bottom: 17px; }
+        .reveal .big-number { font-size: 2.6em; font-weight: 700; color: #123e35; }
+        .reveal #title-slide { text-align: left; padding-top: 85px; }
+        .reveal #title-slide h1, .reveal #title-slide p, .reveal #title-slide .quarto-title-author-name, .reveal #title-slide .quarto-title-affiliation { color: white; }
+        .reveal #title-slide .subtitle { color: #dfc778; }
+        </style>
+---
+
+## The decision
+
+RKR needs a practical answer:
+
+> Which Instagram content format should the restaurant test more often?
+
+## Why Instagram matters
+
+- Instagram helps potential guests see the food, atmosphere, students, and events.
+- Engagement shows that content earned interaction relative to exposure.
+- Engagement is an early signal. It is not the same as a reservation.
+
+## The baseline
+
+::: columns
+::: {.column width="50%"}
+::: big-number
+19
+:::
+
+posts with usable engagement rates
+:::
+
+::: {.column width="50%"}
+- **15** carousels
+- **4** single photos
+- Engagement evaluated relative to reach
+:::
+:::
+
+## What the comparison showed
+
+| Content format | Posts | Median engagement rate |
+|---|---:|---:|
+| Carousel | 15 | **7.14%** |
+| Single photo | 4 | **5.85%** |
+
+::: big-number
++1.29 points
+:::
+
+Carousels produced the higher median engagement rate.
+
+## How to interpret the percentages
+
+A 7.14% median means a typical carousel generated about seven engagements for every 100 accounts reached, based on the metric used in the project.
+
+## What the result tells us
+
+**The baseline supports:**
+
+- Prioritizing carousels in the next test
+- Continuing to measure engagement relative to reach
+- Comparing content under more consistent conditions
+
+**It cannot prove:**
+
+- That format caused the difference
+- That higher engagement produced reservations
+- That four single-photo posts represent future performance
+
+## Recommended next test
+
+1. Select comparable restaurant topics.
+2. Create carousel and single-photo versions.
+3. Keep message style and posting conditions similar.
+4. Track reach, likes, comments, saves, and shares.
+5. Compare engagement rates after the test.
+
+## Managerial takeaway
+
+> Publish and evaluate more carousel content while building a larger, better-balanced comparison.
+
+The goal is a repeatable decision process, not a one-time winning post.
+
+## Thank you
+
+**Spencer Conway**  
+M.S. Digital Marketing candidate  
+Cal Poly Pomona

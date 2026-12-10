@@ -1,0 +1,59 @@
+---
+title: "Digital Marketing"
+description: "E-commerce, social media, positioning, and content strategy projects."
+---
+
+## Work built around real marketing decisions
+
+These projects show how I translate audience needs and business goals into content, positioning, and channel recommendations.
+
+## CPP Farm Store e-commerce project
+
+**Tools:** Shopify, Google Merchant Center, GA4  
+**Focus:** E-commerce setup and digital measurement
+
+I helped develop a Shopify prototype for the Cal Poly Pomona Farm Store and worked with Google Merchant Center and GA4 concepts. The project connected product presentation, online-store structure, and measurement planning.
+
+### What it demonstrates
+
+- Organizing products and information for an online shopping experience
+- Connecting e-commerce work with product visibility and measurement
+- Considering how navigation and product content affect the customer journey
+- Using analytics tools to support future optimization
+
+## Golf Lab Performance marketing plan
+
+**Focus:** Positioning, audience, competitive review, and social media action plan
+
+Golf Lab Performance offers technology-supported coaching through six indoor practice bays, personalized instruction, and practice memberships. Our work examined how the business could communicate its value and use social media more deliberately.
+
+### My contributions
+
+- Developed SWOT and positioning material
+- Examined the customer profile and geographic market
+- Reviewed Instagram, Facebook, TikTok, and YouTube activity
+- Helped create social media objectives, content ideas, and platform recommendations
+- Compared the introductory offer and service model with competitors
+
+### Strategic takeaway
+
+The strongest content opportunity was to show the coaching process and measurable improvement, making the technology and personalized instruction easier to understand.
+
+## HoopTicket College content and outreach
+
+**Role:** Sales representative and content contributor  
+**Focus:** Player acquisition, social content, and relationship management
+
+For HoopTicket College, I support player outreach and content designed to move interested athletes toward the Player Form and onboarding process.
+
+- Instagram content and promotional messaging
+- Short-form video concepts for players and families
+- Athlete outreach, follow-up, and onboarding coordination
+- Lead tracking and communication with recruiting leadership
+- Calls to action guiding athletes to the Player Form
+
+## Restaurant at Kellogg Ranch digital channels
+
+My culminating experience project also reviews how RKR uses its website, newsletter, and social media. This connects Instagram content decisions with the wider customer journey from awareness to reservation consideration.
+
+[See the RKR analytics project](marketing-analytics.qmd#rkr-instagram-content--engagement)

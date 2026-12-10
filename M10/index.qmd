@@ -1,47 +1,67 @@
 ---
-title: "Connecting people, creativity, and data"
+title: "Spencer Conway"
+description: "Digital marketer, analyst, and basketball program leader."
 toc: false
 ---
 
 :::: hero
 ::: eyebrow
-Marketing · Analytics · Player Development
+Digital Marketing · Analytics · Sports
 :::
 
-## Hi, I’m Spencer Conway.
+## I connect creative ideas with measurable results.
 
-I am a graduate student in Cal Poly Pomona’s Master of Science in Digital Marketing program. My background in psychology and basketball player development has shaped how I work with people. I enjoy creating content, building relationships, and using data to understand what works. 
+I am an M.S. in Digital Marketing candidate at Cal Poly Pomona with experience in social media, content creation, events, athlete outreach, and marketing analytics. My background in psychology and basketball player development shapes how I understand audiences, build relationships, and communicate clearly.
 
-[Explore my CEP dashboard](cep.qmd){.btn .btn-primary}
+[Explore my work](digital-marketing.qmd){.btn .btn-primary}
+[View my resume](resume.qmd){.btn .btn-outline-primary}
 ::::
 
 :::::: columns
-:::: {.column width="30%"}
-![Spencer Conway](assets/spencer.jpg){width=220px}
-:::
+:::: {.column width="32%"}
+![Spencer Conway](assets/spencer.jpg){width=240px fig-alt="Portrait of Spencer Conway"}
 ::::
 
-::: {.column width="70%"}
-## Where I want to go
+:::: {.column width="68%"}
+## What I bring
 
-I want to build a career in digital marketing, social media, or marketing operations. I am interested in work that combines creative ideas with measurable results, especially in sports, apparel, and wellness.
+- **Content and brand communication:** social media concepts, short-form video, promotional messaging, website updates, and Canva design.
+- **Marketing analytics:** R, SQL, GA4, survey research, engagement analysis, and performance reporting.
+- **Leadership and coordination:** athlete outreach, event logistics, client communication, and team project work.
 
-## Skills I am developing
+## Career direction
 
--   **Analytics:** R, SQL, GA4, and interpreting marketing performance.
--   **Communication:** content planning, presentations, and visual storytelling.
--   **Project work:** Quarto, GitHub, collaborative research, and organizing deliverables.
--   **Leadership:** coaching, relationship building, and player development.
+I am pursuing digital marketing, social media, marketing coordination, and sports marketing opportunities where I can combine creative execution, relationship building, and data-informed decisions.
+::::
+::::::
+
+## Featured work
+
+:::::: columns
+::: {.column width="50%"}
+::: {.demo-card}
+### RKR Instagram analysis
+
+I analyzed 19 Instagram posts for the Restaurant at Kellogg Ranch. Carousels produced a median engagement rate of **7.14%**, compared with **5.85%** for single photos.
+
+[View the analysis](marketing-analytics.qmd#rkr-instagram-content--engagement)
+:::
+:::
+
+::: {.column width="50%"}
+::: {.demo-card}
+### Digital marketing projects
+
+My work includes an e-commerce prototype for the CPP Farm Store, a marketing plan for Golf Lab Performance, and content and outreach support for HoopTicket College.
+
+[View digital marketing work](digital-marketing.qmd)
+:::
 :::
 ::::::
 
 ## Education
 
-| School                          | Education                              |
-|---------------------------------|----------------------------------------|
-| Cal Poly Pomona                 | M.S. in Digital Marketing, in progress |
-| University of Northern Colorado | B.A. in Psychology                     |
-
-## What you can explore here
-
-The [CEP page](cep.qmd) explains the purpose and limits of my Instagram dashboard. The [styling page](styling.qmd) shows how I used CSS and SCSS. The [listings page](listings.qmd) organizes examples of my work so visitors can find relevant topics.
+| School | Degree |
+|---|---|
+| Cal Poly Pomona | M.S. Digital Marketing, expected August 2027 |
+| University of Northern Colorado | B.A. Psychology, 2023 |

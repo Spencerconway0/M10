@@ -2,30 +2,39 @@ project:
   type: website
   output-dir: _site
   render:
-    - '*.qmd'
-    - 'projects/*.qmd'
+    - "*.qmd"
+    - "projects/*.qmd"
   resources:
     - assets/
     - data/
+
 website:
-  title: Spencer Conway
+  title: "Spencer Conway"
+  description: "Digital marketing and marketing analytics portfolio of Spencer Conway."
+  open-graph: true
+  search: true
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - href: cep.qmd
-        text: CEP Dashboard
-      - href: styling.qmd
-        text: CSS & SCSS
-      - href: listings.qmd
-        text: Portfolio Listings
-  page-footer: 'Spencer Conway · M10 · Sharing Outputs with an Audience'
+      - href: digital-marketing.qmd
+        text: Digital Marketing
+      - href: marketing-analytics.qmd
+        text: Marketing Analytics
+      - href: presentation.qmd
+        text: RKR Presentation
+      - href: resume.qmd
+        text: Resume
+  page-footer:
+    left: "© 2026 Spencer Conway"
+    right: "Built with Quarto"
+
 format:
   html:
     theme: [cosmo, theme.scss]
     css: styles.css
     toc: true
     code-copy: true
-    code-fold: false
+    code-fold: true
     anchor-sections: true
     lang: en
