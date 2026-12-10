@@ -18,19 +18,19 @@ format:
     margin: 0.08
     embed-resources: true
     title-slide-attributes:
-      data-background-color: "#123e35"
+      data-background-color: "#17233b"
     include-in-header:
       text: |
         <style>
-        :root { --r-main-font: Arial, sans-serif; --r-heading-font: Arial, sans-serif; --r-main-color: #25352f; --r-heading-color: #123e35; --r-link-color: #246450; }
+        :root { --r-main-font: Arial, sans-serif; --r-heading-font: Arial, sans-serif; --r-main-color: #202838; --r-heading-color: #17233b; --r-link-color: #2f5bd3; }
         .reveal h1 { font-size: 2.25em; font-weight: 700; }
-        .reveal h2 { font-size: 1.45em; font-weight: 700; border-bottom: 5px solid #c5a65a; padding-bottom: 18px; margin-bottom: 32px; }
+        .reveal h2 { font-size: 1.45em; font-weight: 700; border-bottom: 5px solid #5f84e8; padding-bottom: 18px; margin-bottom: 32px; }
         .reveal p, .reveal li { line-height: 1.4; }
         .reveal li { margin-bottom: 17px; }
-        .reveal .big-number { font-size: 2.6em; font-weight: 700; color: #123e35; }
+        .reveal .big-number { font-size: 2.6em; font-weight: 700; color: #17233b; }
         .reveal #title-slide { text-align: left; padding-top: 85px; }
         .reveal #title-slide h1, .reveal #title-slide p, .reveal #title-slide .quarto-title-author-name, .reveal #title-slide .quarto-title-affiliation { color: white; }
-        .reveal #title-slide .subtitle { color: #dfc778; }
+        .reveal #title-slide .subtitle { color: #a9c0ff; }
         </style>
 ---
 
