@@ -19,7 +19,7 @@ I am an M.S. in Digital Marketing candidate at Cal Poly Pomona with experience i
 
 :::::: columns
 :::: {.column width="32%"}
-![Spencer Conway](assets/spencer.jpg){width=240px fig-alt="Portrait of Spencer Conway"}
+![Spencer Conway](assets/spencer.JPG){width=240px fig-alt="Portrait of Spencer Conway"}
 ::::
 
 :::: {.column width="68%"}
