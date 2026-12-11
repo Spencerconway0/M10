@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">GA4 demo dataset profile</title>
+  <desc id="desc">Three metric cards show 4,295,584 events, 92 days, and approximately 46,691 average events per day.</desc>
+  <rect width="1200" height="330" rx="26" fill="#eef3ff"/>
+  <g font-family="Arial, sans-serif">
+    <rect x="45" y="55" width="340" height="220" rx="20" fill="#ffffff" stroke="#cbd8fb" stroke-width="3"/>
+    <rect x="430" y="55" width="340" height="220" rx="20" fill="#ffffff" stroke="#cbd8fb" stroke-width="3"/>
+    <rect x="815" y="55" width="340" height="220" rx="20" fill="#ffffff" stroke="#cbd8fb" stroke-width="3"/>
+    <text x="215" y="145" text-anchor="middle" font-size="46" font-weight="700" fill="#17233b">4,295,584</text>
+    <text x="215" y="196" text-anchor="middle" font-size="25" fill="#42506b">recorded events</text>
+    <text x="600" y="145" text-anchor="middle" font-size="54" font-weight="700" fill="#2f5bd3">92</text>
+    <text x="600" y="196" text-anchor="middle" font-size="25" fill="#42506b">days represented</text>
+    <text x="985" y="145" text-anchor="middle" font-size="48" font-weight="700" fill="#16877a">46,691</text>
+    <text x="985" y="196" text-anchor="middle" font-size="25" fill="#42506b">average events per day</text>
+  </g>
+</svg>

@@ -1,0 +1,56 @@
+---
+title: "Marketing Analytics"
+description: "Client-facing engagement analysis, research methods, SQL, and applied analytics."
+---
+
+## Turning data into usable decisions
+
+My analytics work focuses on clear business questions, transparent measures, and recommendations that match the limits of the data.
+
+## RKR Instagram Content & Engagement
+
+**Client:** Restaurant at Kellogg Ranch, Cal Poly Pomona  
+**Objective:** Determine which Instagram content format produces the highest engagement rate  
+**Audience:** RKR and Collins College marketing stakeholders
+
+### Business question
+
+RKR needs to understand which Instagram formats generate stronger interaction so its team can prioritize content and design a more focused test.
+
+### Data and method
+
+The baseline included **19 posts with usable engagement rates**:
+
+| Format | Posts | Median engagement rate |
+|---|---:|---:|
+| Carousel | 15 | 7.14% |
+| Single photo | 4 | 5.85% |
+
+Engagement rate was evaluated relative to post reach. I used the median because it describes typical performance in a small sample that may contain unusually strong or weak posts.
+
+### Finding and recommendation
+
+Carousels had a median engagement rate **1.29 percentage points higher**. The result supports testing carousels further, but it does not establish that format caused the difference. The groups were uneven, with only four single-photo posts.
+
+Run a more controlled content test that keeps topic, message, posting conditions, and measurement period as consistent as possible.
+
+[View the presentation](presentation.qmd){.btn .btn-primary}
+
+## Case 31 marketing research analysis
+
+Across several course assignments, I used R for descriptive statistics, hypothesis testing, reliability analysis, factor analysis, measurement-model evaluation, structural equation modeling, and mediation and moderation concepts.
+
+This work strengthened my ability to connect research questions with variables, assess whether measures perform as intended, and explain statistical output in business language.
+
+## SQL and data preparation
+
+My SQL learning portfolio documents filtering, aggregation, joins, and business-focused queries. These skills support the essential work of preparing reliable data before interpretation.
+
+[View my SQL repository](https://github.com/Spencerconway0/ibm-6500-sql-learning-portfolio){target="_blank"}
+
+## Reproducibility and definitions
+
+- [RKR summary CSV](data/rkr-instagram-summary.csv)
+- [Data codebook](data/codebook.md)
+
+The published summary contains aggregate results rather than private client data.

@@ -1,0 +1,42 @@
+---
+title: "Digital Marketing"
+description: "E-commerce, social media, positioning, and content strategy projects."
+---
+
+## Work built around real marketing decisions
+
+These projects show how I translate audience needs and business goals into content, positioning, and channel recommendations.
+
+## CPP Farm Store e-commerce project
+
+- **Project goal:** Build an e-commerce experience that makes Farm Store products easier to discover and understand online.
+- **What I worked on:** Helped develop the Shopify prototype, organized product information, and connected the store structure with customer-journey and measurement considerations.
+- **Tools and platforms:** Shopify, Google Merchant Center, and GA4.
+- **Skills demonstrated:** E-commerce organization, product presentation, website navigation, digital measurement planning, and customer-journey thinking.
+- **Project value:** Created a foundation for presenting products online and measuring how visitors interact with the store.
+
+## Golf Lab Performance marketing plan
+
+- **Project goal:** Build a complete marketing plan that clarifies the business's audience, positioning, competitive value, and social media direction.
+- **What I built:** Completed the full marketing plan, including the SWOT analysis, market segmentation and targeting, positioning, competitor review, social media audit, objectives, recommended platforms, content types, and action plan.
+- **Business context:** Golf Lab Performance provides technology-supported coaching through six indoor practice bays, personalized instruction, introductory evaluations, and practice memberships.
+- **Skills demonstrated:** Marketing strategy, customer analysis, positioning, competitive analysis, social media planning, content strategy, and presentation development.
+- **Project value:** Recommended content that shows the coaching process, technology, and measurable improvement so prospective customers can better understand the service.
+
+## HoopTicket College content and outreach
+
+- **Project goal:** Generate interest from players and families and guide qualified athletes toward the Player Form and onboarding process.
+- **What I worked on:** Developed Instagram content, promotional messaging, short-form video concepts, player outreach, follow-up communication, and onboarding support.
+- **Tools and channels:** Instagram, short-form video, direct outreach, CRM and lead tracking, and the Player Form.
+- **Skills demonstrated:** Content planning, lead generation, relationship management, calls to action, athlete communication, and coordination with recruiting leadership.
+- **Project value:** Helped create a clearer path from social content and outreach to player inquiries and onboarding.
+
+## Restaurant at Kellogg Ranch digital marketing review
+
+- **Project goal:** Understand how RKR's digital channels support customer awareness and reservation consideration.
+- **What I worked on:** Reviewed the website, newsletter, Instagram activity, competitive environment, target market, digital channels, and weaknesses in the current marketing approach.
+- **Channels examined:** Website, newsletter, Instagram, Facebook, and reservation-related touchpoints.
+- **Skills demonstrated:** Digital-channel analysis, competitive review, customer-journey thinking, SWOT analysis, content evaluation, and client communication.
+- **Project value:** Connected Instagram recommendations with the wider customer journey instead of evaluating engagement as an isolated number.
+
+[See the RKR analytics project](marketing-analytics.qmd#rkr-instagram-content--engagement)

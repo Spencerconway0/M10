@@ -1,157 +1,87 @@
 [
   {
-    "objectID": "submission.html",
-    "href": "submission.html",
-    "title": "M10: Sharing Outputs with the Audience",
+    "objectID": "traffic-analytics.html",
+    "href": "traffic-analytics.html",
+    "title": "Website Traffic Analytics",
     "section": "",
-    "text": "Open my M10 website\nOpen the GitHub repository and M10 source files"
+    "text": "This report demonstrates a reproducible website-traffic workflow using Google’s public GA4 obfuscated sample ecommerce dataset. The sample contains 4,295,584 events across 92 days, or approximately 46,691 events per day. The dataset is not traffic from this portfolio; it is clearly labeled practice data used to demonstrate GA4 measurement, SQL, interpretation, and reporting while the new portfolio begins collecting its own traffic.\nThe main managerial takeaway is that useful website analysis requires more than counting page views. A measurement plan should connect acquisition, content use, engagement, and important actions. For this portfolio, that means tracking how visitors arrive, which projects they view, whether they reach the resume, and whether they click professional contact links.\n\n\n\nProfile of the public GA4 sample used for this report."
   },
   {
-    "objectID": "submission.html#website-and-source-files",
-    "href": "submission.html#website-and-source-files",
-    "title": "M10: Sharing Outputs with the Audience",
+    "objectID": "traffic-analytics.html#executive-summary",
+    "href": "traffic-analytics.html#executive-summary",
+    "title": "Website Traffic Analytics",
     "section": "",
-    "text": "Open my M10 website\nOpen the GitHub repository and M10 source files"
+    "text": "This report demonstrates a reproducible website-traffic workflow using Google’s public GA4 obfuscated sample ecommerce dataset. The sample contains 4,295,584 events across 92 days, or approximately 46,691 events per day. The dataset is not traffic from this portfolio; it is clearly labeled practice data used to demonstrate GA4 measurement, SQL, interpretation, and reporting while the new portfolio begins collecting its own traffic.\nThe main managerial takeaway is that useful website analysis requires more than counting page views. A measurement plan should connect acquisition, content use, engagement, and important actions. For this portfolio, that means tracking how visitors arrive, which projects they view, whether they reach the resume, and whether they click professional contact links.\n\n\n\nProfile of the public GA4 sample used for this report."
   },
   {
-    "objectID": "submission.html#what-the-website-includes",
-    "href": "submission.html#what-the-website-includes",
-    "title": "M10: Sharing Outputs with the Audience",
-    "section": "What the website includes",
-    "text": "What the website includes\nThe website includes my background and career interests, a portal to a Quarto dashboard for my RKR Instagram project, working CSS/SCSS styling examples, and a searchable Quarto listing. The dashboard uses clearly labeled simulated data for practice.\nDraft status: The personal photo must be added before final submission."
+    "objectID": "traffic-analytics.html#business-problem-and-audience",
+    "href": "traffic-analytics.html#business-problem-and-audience",
+    "title": "Website Traffic Analytics",
+    "section": "Business problem and audience",
+    "text": "Business problem and audience\n\nManagerial problem\nA portfolio can look polished without showing whether visitors find the most important content. The website owner needs a repeatable way to evaluate discovery, navigation, engagement, and professional-interest actions.\n\n\nIntended audience\n\nSpencer Conway, as the website owner\nProspective employers and hiring managers\nMarketing and analytics professionals\nFaculty evaluating the portfolio project"
   },
   {
-    "objectID": "projects/website.html",
-    "href": "projects/website.html",
-    "title": "Sharing an analysis with an audience",
-    "section": "",
-    "text": "This website connects a short bio, a dashboard, styling examples, and a listing. I organized the pages around what a visitor might want to learn.\nReturn to the home page"
+    "objectID": "traffic-analytics.html#research-questions",
+    "href": "traffic-analytics.html#research-questions",
+    "title": "Website Traffic Analytics",
+    "section": "Research questions",
+    "text": "Research questions\n\nWhich acquisition sources bring visitors to the website?\nWhich pages and projects receive the most views and engagement?\nDo visitors continue from the home page to project and resume content?\nWhich devices require design or navigation improvements?\nWhich changes could increase visits to high-value portfolio content?"
   },
   {
-    "objectID": "projects/instagram.html",
-    "href": "projects/instagram.html",
-    "title": "Instagram dashboard prototype",
-    "section": "",
-    "text": "I built a Quarto dashboard to show how Instagram content categories could be compared. The figures are simulated, and the project page explains their limits.\nView the dashboard context"
+    "objectID": "traffic-analytics.html#data-and-source",
+    "href": "traffic-analytics.html#data-and-source",
+    "title": "Website Traffic Analytics",
+    "section": "Data and source",
+    "text": "Data and source\n\nSource: Google Analytics 4 public BigQuery sample\nDataset: bigquery-public-data.ga4_obfuscated_sample_ecommerce\nBusiness represented: Google Merchandise Store\nPeriod: November 1, 2020–January 31, 2021\nCoverage: 92 daily event tables and 4,295,584 event rows\nPortfolio traffic: Not included in this demonstration\n\nGoogle describes the data as an obfuscated sample of a real-world ecommerce implementation. Some values are placeholders, and internal consistency can be limited. The sample is appropriate for demonstrating an analysis process, but its business results should not be treated as performance results for this portfolio."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Connecting people, creativity, and data",
-    "section": "",
-    "text": "Marketing · Analytics · Player Development\n\n\n\nI am a graduate student in Cal Poly Pomona’s Master of Science in Digital Marketing program. My background in psychology and basketball player development has shaped how I work with people. I enjoy creating content, building relationships, and using data to understand what works.\nExplore my CEP dashboard\n::::::"
+    "objectID": "traffic-analytics.html#method",
+    "href": "traffic-analytics.html#method",
+    "title": "Website Traffic Analytics",
+    "section": "Method",
+    "text": "Method\nThe analysis uses an event-level approach consistent with the GA4 BigQuery export structure.\n\nCount all events across the available daily tables.\nCount distinct dates to confirm the analysis period.\nCalculate average daily event volume.\nReview the event types needed to study acquisition, page use, engagement, and conversion behavior.\nTranslate the workflow into a measurement plan for the portfolio.\n\nSELECT\n  COUNT(*) AS event_count,\n  COUNT(DISTINCT event_date) AS day_count,\n  ROUND(COUNT(*) / COUNT(DISTINCT event_date), 0) AS avg_events_per_day\nFROM `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`;\nThe accompanying codebook defines the measures used in this report."
   },
   {
-    "objectID": "index.html#hi-im-spencer-conway.",
-    "href": "index.html#hi-im-spencer-conway.",
-    "title": "Connecting people, creativity, and data",
-    "section": "",
-    "text": "I am a graduate student in Cal Poly Pomona’s Master of Science in Digital Marketing program. My background in psychology and basketball player development has shaped how I work with people. I enjoy creating content, building relationships, and using data to understand what works.\nExplore my CEP dashboard"
+    "objectID": "traffic-analytics.html#results",
+    "href": "traffic-analytics.html#results",
+    "title": "Website Traffic Analytics",
+    "section": "Results",
+    "text": "Results\n\n\n\n\n\n\n\n\nMeasure\nResult\nInterpretation\n\n\n\n\nTotal events\n4,295,584\nThe sample contains a large volume of recorded interactions.\n\n\nDays represented\n92\nThe dataset covers approximately three months.\n\n\nAverage events per day\n46,691\nEvent volume is substantial enough to demonstrate daily monitoring.\n\n\n\nThe sample also includes events that represent a website journey, including page views, product views, cart activity, checkout activity, and purchases. The sequence illustrates why events should be connected to a decision path rather than reviewed as isolated totals.\n\n\n\nExample GA4 event journey from initial content exposure through a completed action."
   },
   {
-    "objectID": "index.html#where-i-want-to-go",
-    "href": "index.html#where-i-want-to-go",
-    "title": "Connecting people, creativity, and data",
-    "section": "Where I want to go",
-    "text": "Where I want to go\nI want to build a career in digital marketing, social media, or marketing operations. I am interested in work that combines creative ideas with measurable results, especially in sports, apparel, and wellness."
+    "objectID": "traffic-analytics.html#application-to-the-portfolio",
+    "href": "traffic-analytics.html#application-to-the-portfolio",
+    "title": "Website Traffic Analytics",
+    "section": "Application to the portfolio",
+    "text": "Application to the portfolio\nThe ecommerce actions do not directly match a professional portfolio, but the measurement logic transfers well.\n\n\n\n\n\n\n\nDemo concept\nPortfolio equivalent\n\n\n\n\nTraffic source\nHow visitors found the portfolio\n\n\nPage view\nWhich project or resume page was viewed\n\n\nContent engagement\nWhether visitors stayed and continued exploring\n\n\nAdd-to-cart or checkout step\nVisit to resume, LinkedIn, or contact information\n\n\nPurchase\nA meaningful professional inquiry or interview opportunity\n\n\n\n\nRecommended portfolio events\n\npage_view for every portfolio page\nview_project for individual project pages\nview_resume for the resume page\nclick_linkedin for the LinkedIn link\nclick_email for the email link\npresentation_open for the Reveal.js presentation"
   },
   {
-    "objectID": "index.html#skills-i-am-developing",
-    "href": "index.html#skills-i-am-developing",
-    "title": "Connecting people, creativity, and data",
-    "section": "Skills I am developing",
-    "text": "Skills I am developing\n\nAnalytics: R, SQL, GA4, and interpreting marketing performance.\nCommunication: content planning, presentations, and visual storytelling.\nProject work: Quarto, GitHub, collaborative research, and organizing deliverables.\nLeadership: coaching, relationship building, and player development."
+    "objectID": "traffic-analytics.html#recommendations",
+    "href": "traffic-analytics.html#recommendations",
+    "title": "Website Traffic Analytics",
+    "section": "Recommendations",
+    "text": "Recommendations\n\nMeasure the full visitor path. Review acquisition, project views, resume visits, and contact clicks together.\nSeparate results by device. A portfolio must remain easy to read and navigate on both mobile and desktop.\nPrioritize high-value pages. Feature projects that lead visitors toward the resume or professional contact actions.\nUse a consistent reporting period. A monthly review will be more useful than reacting to isolated daily changes.\nReplace the demo baseline with portfolio data. After enough traffic accumulates, update this page using the same structure and clearly report the new analysis period."
   },
   {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Connecting people, creativity, and data",
-    "section": "Education",
-    "text": "Education\n\n\n\n\n\n\n\nSchool\nEducation\n\n\n\n\nCal Poly Pomona\nM.S. in Digital Marketing, in progress\n\n\nUniversity of Northern Colorado\nB.A. in Psychology"
+    "objectID": "traffic-analytics.html#limitations",
+    "href": "traffic-analytics.html#limitations",
+    "title": "Website Traffic Analytics",
+    "section": "Limitations",
+    "text": "Limitations\n\nThe data represents an ecommerce website, not this portfolio.\nThe sample is historical and covers November 2020 through January 2021.\nGoogle obfuscated the data, so some values are placeholders and internal consistency may be limited.\nEvent volume does not automatically indicate business success.\nThe current report demonstrates the analytical method; portfolio-specific conclusions require portfolio-specific GA4 data."
   },
   {
-    "objectID": "index.html#what-you-can-explore-here",
-    "href": "index.html#what-you-can-explore-here",
-    "title": "Connecting people, creativity, and data",
-    "section": "What you can explore here",
-    "text": "What you can explore here\nThe CEP page explains the purpose and limits of my Instagram dashboard. The styling page shows how I used CSS and SCSS. The listings page organizes examples of my work so visitors can find relevant topics."
+    "objectID": "traffic-analytics.html#references",
+    "href": "traffic-analytics.html#references",
+    "title": "Website Traffic Analytics",
+    "section": "References",
+    "text": "References\n\nGoogle Analytics Demo Account\nGoogle Analytics BigQuery Sample Ecommerce Dataset\nBasic Queries for Google Analytics Event Export Data"
   },
   {
-    "objectID": "cep.html",
-    "href": "cep.html",
-    "title": "Instagram Content & Engagement",
-    "section": "",
-    "text": "My part of the CEP focuses on Instagram content and engagement. I want to understand which content types and messages attract stronger responses and may support reservation intent. This dashboard is a prototype of how I could share those results with the client.\nOpen the Quarto dashboard"
-  },
-  {
-    "objectID": "cep.html#helping-rkr-understand-its-audience",
-    "href": "cep.html#helping-rkr-understand-its-audience",
-    "title": "Instagram Content & Engagement",
-    "section": "",
-    "text": "My part of the CEP focuses on Instagram content and engagement. I want to understand which content types and messages attract stronger responses and may support reservation intent. This dashboard is a prototype of how I could share those results with the client.\nOpen the Quarto dashboard"
-  },
-  {
-    "objectID": "cep.html#what-the-dashboard-measures",
-    "href": "cep.html#what-the-dashboard-measures",
-    "title": "Instagram Content & Engagement",
-    "section": "What the dashboard measures",
-    "text": "What the dashboard measures\n\n\n\n\n\n\n\n\nMeasure\nCalculation\nHow the client could use it\n\n\n\n\nEngagement rate by reach\nEngagements ÷ reach × 100\nCompare responses relative to exposure\n\n\nEngagements\nLikes + comments + saves + shares\nUnderstand interaction volume\n\n\nProfile actions\nTotal actions reported for the included posts\nExplore interest beyond the post\n\n\n\nThe sample CSV treats reach as the sum of post reach. A person may appear in the reach of more than one post, so this is not unique campaign reach. Profile actions are a total action count, not a count of unique people or reservations."
-  },
-  {
-    "objectID": "cep.html#from-a-prototype-to-client-reporting",
-    "href": "cep.html#from-a-prototype-to-client-reporting",
-    "title": "Instagram Content & Engagement",
-    "section": "From a prototype to client reporting",
-    "text": "From a prototype to client reporting\nI would replace the sample CSV with an approved Instagram Insights export, use the same reporting period for each comparison, and document how each metric is defined. I would also code message styles and compare similar posting conditions. If tagged link data becomes available, I could examine Instagram referral activity separately.\nFor the pilot, I would compare a baseline period with a planned content test. Higher engagement alone would not establish that Instagram increased reservations. A small sample, repeat exposure, different posting times, and other marketing activity could affect the results."
-  },
-  {
-    "objectID": "cep.html#how-this-was-built",
-    "href": "cep.html#how-this-was-built",
-    "title": "Instagram Content & Engagement",
-    "section": "How this was built",
-    "text": "How this was built\nThe dashboard uses Quarto’s format: dashboard, cards, a chart, and a table. Its values were calculated from the included CSV during project preparation. The chart and table are static; after replacing the data, their summaries must be recalculated and the site rendered again. This version does not connect to Instagram or update automatically.\nDashboard documentation"
-  },
-  {
-    "objectID": "listings.html",
-    "href": "listings.html",
-    "title": "Find work by topic",
-    "section": "",
-    "text": "These short project notes document work included in this M10 website. Use the category labels or search box to find a topic.\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\nDesign\n\nQuarto\n\n\n\nCSS components and an SCSS theme for a readable site.\n\n\n\n\n\n\n\n\n\n\n\nAnalytics\n\nCEP\n\n\n\nA demonstration of content performance reporting.\n\n\n\n\n\n\n\n\n\n\n\nCommunication\n\nQuarto\n\n\n\nNavigation, project context, and organized portfolio notes.\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "listings.html#browse-the-examples",
-    "href": "listings.html#browse-the-examples",
-    "title": "Find work by topic",
-    "section": "",
-    "text": "These short project notes document work included in this M10 website. Use the category labels or search box to find a topic.\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\nDesign\n\nQuarto\n\n\n\nCSS components and an SCSS theme for a readable site.\n\n\n\n\n\n\n\n\n\n\n\nAnalytics\n\nCEP\n\n\n\nA demonstration of content performance reporting.\n\n\n\n\n\n\n\n\n\n\n\nCommunication\n\nQuarto\n\n\n\nNavigation, project context, and organized portfolio notes.\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "listings.html#what-is-a-listing",
-    "href": "listings.html#what-is-a-listing",
-    "title": "Find work by topic",
-    "section": "What is a listing?",
-    "text": "What is a listing?\nA Quarto listing builds an organized collection of pages using their metadata. Instead of adding every project link manually, I can place a QMD file in projects/ and give it a title, description, and categories. The listing updates when I render the website."
-  },
-  {
-    "objectID": "listings.html#how-i-set-it-up",
-    "href": "listings.html#how-i-set-it-up",
-    "title": "Find work by topic",
-    "section": "How I set it up",
-    "text": "How I set it up\nlisting:\n  id: portfolio\n  contents: projects\n  type: grid\n  fields: [title, description, categories]\n  categories: true\n  filter-ui: true\n  sort: title\nA project page supplies the information used on its card:\ntitle: \"Instagram dashboard prototype\"\ndescription: \"A demonstration of content performance reporting.\"\ncategories: [Analytics, CEP]"
-  },
-  {
-    "objectID": "listings.html#how-this-helps-my-portfolio",
-    "href": "listings.html#how-this-helps-my-portfolio",
-    "title": "Find work by topic",
-    "section": "How this helps my portfolio",
-    "text": "How this helps my portfolio\nI could organize future work into analytics, content, and research categories. A hiring manager could quickly find a dashboard or read about a project’s purpose and limitations. I would add real results only after checking the data and confirming permission to share it.\nQuarto listings guide"
-  },
-  {
-    "objectID": "projects/styling.html",
-    "href": "projects/styling.html",
-    "title": "A consistent visual style",
-    "section": "",
-    "text": "I used SCSS variables for shared theme choices and CSS classes for specific components. The styling page includes the code and a live example.\nExplore the styling examples"
+    "objectID": "traffic-analytics.html#next-phase",
+    "href": "traffic-analytics.html#next-phase",
+    "title": "Website Traffic Analytics",
+    "section": "Next phase",
+    "text": "Next phase\nAfter publication, the portfolio should be connected to its own GA4 property. Once sufficient traffic is available, this page can retain the same report structure while replacing the demo results with portfolio page, source, device, engagement, and professional-action metrics."
   },
   {
     "objectID": "styling.html",
@@ -194,5 +124,355 @@
     "title": "Making a Quarto website easier to read",
     "section": "Keeping the site usable",
     "text": "Keeping the site usable\nI included visible keyboard focus outlines, descriptive links, and a mobile media query that reduces the hero padding and photo area on small screens. Meaningful images need alternative text. I also kept the main information in text so color alone does not communicate meaning.\nQuarto HTML theming guide"
+  },
+  {
+    "objectID": "projects/website.html",
+    "href": "projects/website.html",
+    "title": "Sharing an analysis with an audience",
+    "section": "",
+    "text": "This website connects a short bio, a dashboard, styling examples, and a listing. I organized the pages around what a visitor might want to learn.\nReturn to the home page"
+  },
+  {
+    "objectID": "projects/instagram.html",
+    "href": "projects/instagram.html",
+    "title": "Instagram dashboard prototype",
+    "section": "",
+    "text": "I built a Quarto dashboard to show how Instagram content categories could be compared. The figures are simulated, and the project page explains their limits.\nView the dashboard context"
+  },
+  {
+    "objectID": "marketing-analytics.html",
+    "href": "marketing-analytics.html",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "My analytics work focuses on clear business questions, transparent measures, and recommendations that match the limits of the data."
+  },
+  {
+    "objectID": "marketing-analytics.html#turning-data-into-usable-decisions",
+    "href": "marketing-analytics.html#turning-data-into-usable-decisions",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "My analytics work focuses on clear business questions, transparent measures, and recommendations that match the limits of the data."
+  },
+  {
+    "objectID": "marketing-analytics.html#rkr-instagram-content-engagement",
+    "href": "marketing-analytics.html#rkr-instagram-content-engagement",
+    "title": "Marketing Analytics",
+    "section": "RKR Instagram Content & Engagement",
+    "text": "RKR Instagram Content & Engagement\nClient: Restaurant at Kellogg Ranch, Cal Poly Pomona\nObjective: Determine which Instagram content format produces the highest engagement rate\nAudience: RKR and Collins College marketing stakeholders\n\nBusiness question\nRKR needs to understand which Instagram formats generate stronger interaction so its team can prioritize content and design a more focused test.\n\n\nData and method\nThe baseline included 19 posts with usable engagement rates:\n\n\n\nFormat\nPosts\nMedian engagement rate\n\n\n\n\nCarousel\n15\n7.14%\n\n\nSingle photo\n4\n5.85%\n\n\n\nEngagement rate was evaluated relative to post reach. I used the median because it describes typical performance in a small sample that may contain unusually strong or weak posts.\n\n\nFinding and recommendation\nCarousels had a median engagement rate 1.29 percentage points higher. The result supports testing carousels further, but it does not establish that format caused the difference. The groups were uneven, with only four single-photo posts.\nRun a more controlled content test that keeps topic, message, posting conditions, and measurement period as consistent as possible.\nView the presentation"
+  },
+  {
+    "objectID": "marketing-analytics.html#case-31-marketing-research-analysis",
+    "href": "marketing-analytics.html#case-31-marketing-research-analysis",
+    "title": "Marketing Analytics",
+    "section": "Case 31 marketing research analysis",
+    "text": "Case 31 marketing research analysis\nAcross several course assignments, I used R for descriptive statistics, hypothesis testing, reliability analysis, factor analysis, measurement-model evaluation, structural equation modeling, and mediation and moderation concepts.\nThis work strengthened my ability to connect research questions with variables, assess whether measures perform as intended, and explain statistical output in business language."
+  },
+  {
+    "objectID": "marketing-analytics.html#sql-and-data-preparation",
+    "href": "marketing-analytics.html#sql-and-data-preparation",
+    "title": "Marketing Analytics",
+    "section": "SQL and data preparation",
+    "text": "SQL and data preparation\nMy SQL learning portfolio documents filtering, aggregation, joins, and business-focused queries. These skills support the essential work of preparing reliable data before interpretation.\nView my SQL repository"
+  },
+  {
+    "objectID": "marketing-analytics.html#reproducibility-and-definitions",
+    "href": "marketing-analytics.html#reproducibility-and-definitions",
+    "title": "Marketing Analytics",
+    "section": "Reproducibility and definitions",
+    "text": "Reproducibility and definitions\n\nRKR summary CSV\nData codebook\n\nThe published summary contains aggregate results rather than private client data."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Spencer Conway",
+    "section": "",
+    "text": "Digital Marketing · Analytics · Sports\n\n\n\nI am an M.S. in Digital Marketing candidate at Cal Poly Pomona with experience in social media, content creation, events, athlete outreach, and marketing analytics. My background in psychology and basketball player development shapes how I understand audiences, build relationships, and communicate clearly.\nExplore my work View my resume"
+  },
+  {
+    "objectID": "index.html#i-connect-creative-ideas-with-measurable-results.",
+    "href": "index.html#i-connect-creative-ideas-with-measurable-results.",
+    "title": "Spencer Conway",
+    "section": "",
+    "text": "I am an M.S. in Digital Marketing candidate at Cal Poly Pomona with experience in social media, content creation, events, athlete outreach, and marketing analytics. My background in psychology and basketball player development shapes how I understand audiences, build relationships, and communicate clearly.\nExplore my work View my resume"
+  },
+  {
+    "objectID": "index.html#what-i-bring",
+    "href": "index.html#what-i-bring",
+    "title": "Spencer Conway",
+    "section": "What I bring",
+    "text": "What I bring\n\nContent and brand communication: social media concepts, short-form video, promotional messaging, website updates, and Canva design.\nMarketing analytics: R, SQL, GA4, survey research, engagement analysis, and performance reporting.\nLeadership and coordination: athlete outreach, event logistics, client communication, and team project work."
+  },
+  {
+    "objectID": "index.html#career-direction",
+    "href": "index.html#career-direction",
+    "title": "Spencer Conway",
+    "section": "Career direction",
+    "text": "Career direction\nI am pursuing digital marketing, social media, marketing coordination, and sports marketing opportunities where I can combine creative execution, relationship building, and data-informed decisions."
+  },
+  {
+    "objectID": "index.html#featured-work",
+    "href": "index.html#featured-work",
+    "title": "Spencer Conway",
+    "section": "Featured work",
+    "text": "Featured work\n\n\n\nRKR Instagram analysis\nI analyzed 19 Instagram posts for the Restaurant at Kellogg Ranch. Carousels produced a median engagement rate of 7.14%, compared with 5.85% for single photos.\nView the analysis\n\n\n\nDigital marketing projects\nMy work includes an e-commerce prototype for the CPP Farm Store, a marketing plan for Golf Lab Performance, and content and outreach support for HoopTicket College.\nView digital marketing work"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Spencer Conway",
+    "section": "Education",
+    "text": "Education\n\n\n\nSchool\nDegree\n\n\n\n\nCal Poly Pomona\nM.S. Digital Marketing, expected August 2027\n\n\nUniversity of Northern Colorado\nB.A. Psychology, 2023"
+  },
+  {
+    "objectID": "cep.html",
+    "href": "cep.html",
+    "title": "Instagram Content & Engagement",
+    "section": "",
+    "text": "My part of the CEP focuses on Instagram content and engagement. I want to understand which content types and messages attract stronger responses and may support reservation intent. This dashboard is a prototype of how I could share those results with the client.\nOpen the Quarto dashboard"
+  },
+  {
+    "objectID": "cep.html#helping-rkr-understand-its-audience",
+    "href": "cep.html#helping-rkr-understand-its-audience",
+    "title": "Instagram Content & Engagement",
+    "section": "",
+    "text": "My part of the CEP focuses on Instagram content and engagement. I want to understand which content types and messages attract stronger responses and may support reservation intent. This dashboard is a prototype of how I could share those results with the client.\nOpen the Quarto dashboard"
+  },
+  {
+    "objectID": "cep.html#what-the-dashboard-measures",
+    "href": "cep.html#what-the-dashboard-measures",
+    "title": "Instagram Content & Engagement",
+    "section": "What the dashboard measures",
+    "text": "What the dashboard measures\n\n\n\n\n\n\n\n\nMeasure\nCalculation\nHow the client could use it\n\n\n\n\nEngagement rate by reach\nEngagements ÷ reach × 100\nCompare responses relative to exposure\n\n\nEngagements\nLikes + comments + saves + shares\nUnderstand interaction volume\n\n\nProfile actions\nTotal actions reported for the included posts\nExplore interest beyond the post\n\n\n\nThe sample CSV treats reach as the sum of post reach. A person may appear in the reach of more than one post, so this is not unique campaign reach. Profile actions are a total action count, not a count of unique people or reservations."
+  },
+  {
+    "objectID": "cep.html#from-a-prototype-to-client-reporting",
+    "href": "cep.html#from-a-prototype-to-client-reporting",
+    "title": "Instagram Content & Engagement",
+    "section": "From a prototype to client reporting",
+    "text": "From a prototype to client reporting\nI would replace the sample CSV with an approved Instagram Insights export, use the same reporting period for each comparison, and document how each metric is defined. I would also code message styles and compare similar posting conditions. If tagged link data becomes available, I could examine Instagram referral activity separately.\nFor the pilot, I would compare a baseline period with a planned content test. Higher engagement alone would not establish that Instagram increased reservations. A small sample, repeat exposure, different posting times, and other marketing activity could affect the results."
+  },
+  {
+    "objectID": "cep.html#how-this-was-built",
+    "href": "cep.html#how-this-was-built",
+    "title": "Instagram Content & Engagement",
+    "section": "How this was built",
+    "text": "How this was built\nThe dashboard uses Quarto’s format: dashboard, cards, a chart, and a table. Its values were calculated from the included CSV during project preparation. The chart and table are static; after replacing the data, their summaries must be recalculated and the site rendered again. This version does not connect to Instagram or update automatically.\nDashboard documentation"
+  },
+  {
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Digital Marketing",
+    "section": "",
+    "text": "These projects show how I translate audience needs and business goals into content, positioning, and channel recommendations."
+  },
+  {
+    "objectID": "digital-marketing.html#work-built-around-real-marketing-decisions",
+    "href": "digital-marketing.html#work-built-around-real-marketing-decisions",
+    "title": "Digital Marketing",
+    "section": "",
+    "text": "These projects show how I translate audience needs and business goals into content, positioning, and channel recommendations."
+  },
+  {
+    "objectID": "digital-marketing.html#cpp-farm-store-e-commerce-project",
+    "href": "digital-marketing.html#cpp-farm-store-e-commerce-project",
+    "title": "Digital Marketing",
+    "section": "CPP Farm Store e-commerce project",
+    "text": "CPP Farm Store e-commerce project\n\nProject goal: Build an e-commerce experience that makes Farm Store products easier to discover and understand online.\nWhat I worked on: Helped develop the Shopify prototype, organized product information, and connected the store structure with customer-journey and measurement considerations.\nTools and platforms: Shopify, Google Merchant Center, and GA4.\nSkills demonstrated: E-commerce organization, product presentation, website navigation, digital measurement planning, and customer-journey thinking.\nProject value: Created a foundation for presenting products online and measuring how visitors interact with the store."
+  },
+  {
+    "objectID": "digital-marketing.html#golf-lab-performance-marketing-plan",
+    "href": "digital-marketing.html#golf-lab-performance-marketing-plan",
+    "title": "Digital Marketing",
+    "section": "Golf Lab Performance marketing plan",
+    "text": "Golf Lab Performance marketing plan\n\nProject goal: Build a complete marketing plan that clarifies the business’s audience, positioning, competitive value, and social media direction.\nWhat I built: Completed the full marketing plan, including the SWOT analysis, market segmentation and targeting, positioning, competitor review, social media audit, objectives, recommended platforms, content types, and action plan.\nBusiness context: Golf Lab Performance provides technology-supported coaching through six indoor practice bays, personalized instruction, introductory evaluations, and practice memberships.\nSkills demonstrated: Marketing strategy, customer analysis, positioning, competitive analysis, social media planning, content strategy, and presentation development.\nProject value: Recommended content that shows the coaching process, technology, and measurable improvement so prospective customers can better understand the service."
+  },
+  {
+    "objectID": "digital-marketing.html#hoopticket-college-content-and-outreach",
+    "href": "digital-marketing.html#hoopticket-college-content-and-outreach",
+    "title": "Digital Marketing",
+    "section": "HoopTicket College content and outreach",
+    "text": "HoopTicket College content and outreach\n\nProject goal: Generate interest from players and families and guide qualified athletes toward the Player Form and onboarding process.\nWhat I worked on: Developed Instagram content, promotional messaging, short-form video concepts, player outreach, follow-up communication, and onboarding support.\nTools and channels: Instagram, short-form video, direct outreach, CRM and lead tracking, and the Player Form.\nSkills demonstrated: Content planning, lead generation, relationship management, calls to action, athlete communication, and coordination with recruiting leadership.\nProject value: Helped create a clearer path from social content and outreach to player inquiries and onboarding."
+  },
+  {
+    "objectID": "digital-marketing.html#restaurant-at-kellogg-ranch-digital-marketing-review",
+    "href": "digital-marketing.html#restaurant-at-kellogg-ranch-digital-marketing-review",
+    "title": "Digital Marketing",
+    "section": "Restaurant at Kellogg Ranch digital marketing review",
+    "text": "Restaurant at Kellogg Ranch digital marketing review\n\nProject goal: Understand how RKR’s digital channels support customer awareness and reservation consideration.\nWhat I worked on: Reviewed the website, newsletter, Instagram activity, competitive environment, target market, digital channels, and weaknesses in the current marketing approach.\nChannels examined: Website, newsletter, Instagram, Facebook, and reservation-related touchpoints.\nSkills demonstrated: Digital-channel analysis, competitive review, customer-journey thinking, SWOT analysis, content evaluation, and client communication.\nProject value: Connected Instagram recommendations with the wider customer journey instead of evaluating engagement as an isolated number.\n\nSee the RKR analytics project"
+  },
+  {
+    "objectID": "listings.html",
+    "href": "listings.html",
+    "title": "Find work by topic",
+    "section": "",
+    "text": "These short project notes document work included in this M10 website. Use the category labels or search box to find a topic.\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\nDesign\n\nQuarto\n\n\n\nCSS components and an SCSS theme for a readable site.\n\n\n\n\n\n\n\n\n\n\n\nAnalytics\n\nCEP\n\n\n\nA demonstration of content performance reporting.\n\n\n\n\n\n\n\n\n\n\n\nCommunication\n\nQuarto\n\n\n\nNavigation, project context, and organized portfolio notes.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "listings.html#browse-the-examples",
+    "href": "listings.html#browse-the-examples",
+    "title": "Find work by topic",
+    "section": "",
+    "text": "These short project notes document work included in this M10 website. Use the category labels or search box to find a topic.\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\nDesign\n\nQuarto\n\n\n\nCSS components and an SCSS theme for a readable site.\n\n\n\n\n\n\n\n\n\n\n\nAnalytics\n\nCEP\n\n\n\nA demonstration of content performance reporting.\n\n\n\n\n\n\n\n\n\n\n\nCommunication\n\nQuarto\n\n\n\nNavigation, project context, and organized portfolio notes.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "listings.html#what-is-a-listing",
+    "href": "listings.html#what-is-a-listing",
+    "title": "Find work by topic",
+    "section": "What is a listing?",
+    "text": "What is a listing?\nA Quarto listing builds an organized collection of pages using their metadata. Instead of adding every project link manually, I can place a QMD file in projects/ and give it a title, description, and categories. The listing updates when I render the website."
+  },
+  {
+    "objectID": "listings.html#how-i-set-it-up",
+    "href": "listings.html#how-i-set-it-up",
+    "title": "Find work by topic",
+    "section": "How I set it up",
+    "text": "How I set it up\nlisting:\n  id: portfolio\n  contents: projects\n  type: grid\n  fields: [title, description, categories]\n  categories: true\n  filter-ui: true\n  sort: title\nA project page supplies the information used on its card:\ntitle: \"Instagram dashboard prototype\"\ndescription: \"A demonstration of content performance reporting.\"\ncategories: [Analytics, CEP]"
+  },
+  {
+    "objectID": "listings.html#how-this-helps-my-portfolio",
+    "href": "listings.html#how-this-helps-my-portfolio",
+    "title": "Find work by topic",
+    "section": "How this helps my portfolio",
+    "text": "How this helps my portfolio\nI could organize future work into analytics, content, and research categories. A hiring manager could quickly find a dashboard or read about a project’s purpose and limitations. I would add real results only after checking the data and confirming permission to share it.\nQuarto listings guide"
+  },
+  {
+    "objectID": "presentation.html#the-decision",
+    "href": "presentation.html#the-decision",
+    "title": "What Should RKR Post Next?",
+    "section": "The decision",
+    "text": "The decision\nRKR needs a practical answer:\n\nWhich Instagram content format should the restaurant test more often?"
+  },
+  {
+    "objectID": "presentation.html#why-instagram-matters",
+    "href": "presentation.html#why-instagram-matters",
+    "title": "What Should RKR Post Next?",
+    "section": "Why Instagram matters",
+    "text": "Why Instagram matters\n\nInstagram helps potential guests see the food, atmosphere, students, and events.\nEngagement shows that content earned interaction relative to exposure.\nEngagement is an early signal. It is not the same as a reservation."
+  },
+  {
+    "objectID": "presentation.html#the-baseline",
+    "href": "presentation.html#the-baseline",
+    "title": "What Should RKR Post Next?",
+    "section": "The baseline",
+    "text": "The baseline\n\n\n\n19\n\nposts with usable engagement rates\n\n\n15 carousels\n4 single photos\nEngagement evaluated relative to reach"
+  },
+  {
+    "objectID": "presentation.html#what-the-comparison-showed",
+    "href": "presentation.html#what-the-comparison-showed",
+    "title": "What Should RKR Post Next?",
+    "section": "What the comparison showed",
+    "text": "What the comparison showed\n\n\n\nContent format\nPosts\nMedian engagement rate\n\n\n\n\nCarousel\n15\n7.14%\n\n\nSingle photo\n4\n5.85%\n\n\n\n\n+1.29 points\n\nCarousels produced the higher median engagement rate."
+  },
+  {
+    "objectID": "presentation.html#how-to-interpret-the-percentages",
+    "href": "presentation.html#how-to-interpret-the-percentages",
+    "title": "What Should RKR Post Next?",
+    "section": "How to interpret the percentages",
+    "text": "How to interpret the percentages\nA 7.14% median means a typical carousel generated about seven engagements for every 100 accounts reached, based on the metric used in the project."
+  },
+  {
+    "objectID": "presentation.html#what-the-result-tells-us",
+    "href": "presentation.html#what-the-result-tells-us",
+    "title": "What Should RKR Post Next?",
+    "section": "What the result tells us",
+    "text": "What the result tells us\nThe baseline supports:\n\nPrioritizing carousels in the next test\nContinuing to measure engagement relative to reach\nComparing content under more consistent conditions\n\nIt cannot prove:\n\nThat format caused the difference\nThat higher engagement produced reservations\nThat four single-photo posts represent future performance"
+  },
+  {
+    "objectID": "presentation.html#recommended-next-test",
+    "href": "presentation.html#recommended-next-test",
+    "title": "What Should RKR Post Next?",
+    "section": "Recommended next test",
+    "text": "Recommended next test\n\nSelect comparable restaurant topics.\nCreate carousel and single-photo versions.\nKeep message style and posting conditions similar.\nTrack reach, likes, comments, saves, and shares.\nCompare engagement rates after the test."
+  },
+  {
+    "objectID": "presentation.html#managerial-takeaway",
+    "href": "presentation.html#managerial-takeaway",
+    "title": "What Should RKR Post Next?",
+    "section": "Managerial takeaway",
+    "text": "Managerial takeaway\n\nPublish and evaluate more carousel content while building a larger, better-balanced comparison.\n\nThe goal is a repeatable decision process, not a one-time winning post."
+  },
+  {
+    "objectID": "presentation.html#thank-you",
+    "href": "presentation.html#thank-you",
+    "title": "What Should RKR Post Next?",
+    "section": "Thank you",
+    "text": "Thank you\nSpencer Conway\nM.S. Digital Marketing candidate\nCal Poly Pomona"
+  },
+  {
+    "objectID": "projects/styling.html",
+    "href": "projects/styling.html",
+    "title": "A consistent visual style",
+    "section": "",
+    "text": "I used SCSS variables for shared theme choices and CSS classes for specific components. The styling page includes the code and a live example.\nExplore the styling examples"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Marketing Coordinator · Digital Content · Brand Communications\nHuntington Beach, California\nEmail Spencer · LinkedIn"
+  },
+  {
+    "objectID": "resume.html#spencer-conway",
+    "href": "resume.html#spencer-conway",
+    "title": "Resume",
+    "section": "",
+    "text": "Marketing Coordinator · Digital Content · Brand Communications\nHuntington Beach, California\nEmail Spencer · LinkedIn"
+  },
+  {
+    "objectID": "resume.html#professional-summary",
+    "href": "resume.html#professional-summary",
+    "title": "Resume",
+    "section": "Professional summary",
+    "text": "Professional summary\nMarketing professional and M.S. in Digital Marketing candidate with experience coordinating social media content, website updates, email communications, branded collateral, and events. Skilled in digital asset organization, performance reporting, and service-oriented communication."
+  },
+  {
+    "objectID": "resume.html#core-skills",
+    "href": "resume.html#core-skills",
+    "title": "Resume",
+    "section": "Core skills",
+    "text": "Core skills\n\n\nSocial media and content creation\nWebsite updates\nEmail marketing support\nDigital asset management\nBrand consistency\nEvent coordination\nMarketing collateral\nPerformance reporting\nCRM\nCanva\nMicrosoft Excel and Word"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Resume",
+    "section": "Experience",
+    "text": "Experience\n\nMarketing & Content Coordinator · HoopTicket · 2023–Present\nDevelop Instagram content, promotional messaging, and short-form video concepts. Coordinate athlete outreach, onboarding, follow-up communication, and relationship tracking.\n\n\nProgram Manager · Jordan Lawley Basketball · 2023–Present\nCreate promotional materials, email communications, website updates, and Canva graphics. Coordinate event logistics, registration, communication, and branded media assets.\n\n\nCo-Founder & Assistant Director · Magic Select Basketball · 2024–Present\nCreate social graphics, announcements, and athlete-focused content. Coordinate event materials, staffing, facilities, and family communication.\n\n\nFreelance Marketing & Graphic Design · 2025–Present\nDesign branded flyers, social graphics, and promotional collateral for sports programs and local brands."
+  },
+  {
+    "objectID": "resume.html#selected-project",
+    "href": "resume.html#selected-project",
+    "title": "Resume",
+    "section": "Selected project",
+    "text": "Selected project\nAnalyzed 19 RKR Instagram posts and compared median engagement rates for carousels (7.14%) and single photos (5.85%) to inform future content testing."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Resume",
+    "section": "Education",
+    "text": "Education\n\nM.S. Digital Marketing, Cal Poly Pomona — expected August 2027\nB.A. Psychology, University of Northern Colorado — 2023"
+  },
+  {
+    "objectID": "submission.html",
+    "href": "submission.html",
+    "title": "M10: Sharing Outputs with the Audience",
+    "section": "",
+    "text": "Open my M10 website\nOpen the GitHub repository and M10 source files"
+  },
+  {
+    "objectID": "submission.html#website-and-source-files",
+    "href": "submission.html#website-and-source-files",
+    "title": "M10: Sharing Outputs with the Audience",
+    "section": "",
+    "text": "Open my M10 website\nOpen the GitHub repository and M10 source files"
+  },
+  {
+    "objectID": "submission.html#what-the-website-includes",
+    "href": "submission.html#what-the-website-includes",
+    "title": "M10: Sharing Outputs with the Audience",
+    "section": "What the website includes",
+    "text": "What the website includes\nThe website includes my background and career interests, a portal to a Quarto dashboard for my RKR Instagram project, working CSS/SCSS styling examples, and a searchable Quarto listing. The dashboard uses clearly labeled simulated data for practice.\nDraft status: The personal photo must be added before final submission."
   }
 ]

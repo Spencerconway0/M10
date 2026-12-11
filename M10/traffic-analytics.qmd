@@ -1,0 +1,125 @@
+---
+title: "Website Traffic Analytics"
+subtitle: "GA4 Demo Analysis and Portfolio Measurement Plan"
+description: "A reproducible analysis using Google's public GA4 ecommerce sample and a measurement plan for this portfolio."
+toc: true
+---
+
+## Executive summary
+
+This report demonstrates a reproducible website-traffic workflow using Google's public **GA4 obfuscated sample ecommerce dataset**. The sample contains **4,295,584 events across 92 days**, or approximately **46,691 events per day**. The dataset is not traffic from this portfolio; it is clearly labeled practice data used to demonstrate GA4 measurement, SQL, interpretation, and reporting while the new portfolio begins collecting its own traffic.
+
+The main managerial takeaway is that useful website analysis requires more than counting page views. A measurement plan should connect acquisition, content use, engagement, and important actions. For this portfolio, that means tracking how visitors arrive, which projects they view, whether they reach the resume, and whether they click professional contact links.
+
+![Profile of the public GA4 sample used for this report.](assets/ga4-demo-profile.svg){fig-alt="GA4 demo dataset profile showing 4,295,584 events, 92 days, and approximately 46,691 average events per day."}
+
+## Business problem and audience
+
+### Managerial problem
+
+A portfolio can look polished without showing whether visitors find the most important content. The website owner needs a repeatable way to evaluate discovery, navigation, engagement, and professional-interest actions.
+
+### Intended audience
+
+- Spencer Conway, as the website owner
+- Prospective employers and hiring managers
+- Marketing and analytics professionals
+- Faculty evaluating the portfolio project
+
+## Research questions
+
+1. Which acquisition sources bring visitors to the website?
+2. Which pages and projects receive the most views and engagement?
+3. Do visitors continue from the home page to project and resume content?
+4. Which devices require design or navigation improvements?
+5. Which changes could increase visits to high-value portfolio content?
+
+## Data and source
+
+- **Source:** Google Analytics 4 public BigQuery sample
+- **Dataset:** `bigquery-public-data.ga4_obfuscated_sample_ecommerce`
+- **Business represented:** Google Merchandise Store
+- **Period:** November 1, 2020–January 31, 2021
+- **Coverage:** 92 daily event tables and 4,295,584 event rows
+- **Portfolio traffic:** Not included in this demonstration
+
+Google describes the data as an obfuscated sample of a real-world ecommerce implementation. Some values are placeholders, and internal consistency can be limited. The sample is appropriate for demonstrating an analysis process, but its business results should not be treated as performance results for this portfolio.
+
+## Method
+
+The analysis uses an event-level approach consistent with the GA4 BigQuery export structure.
+
+1. Count all events across the available daily tables.
+2. Count distinct dates to confirm the analysis period.
+3. Calculate average daily event volume.
+4. Review the event types needed to study acquisition, page use, engagement, and conversion behavior.
+5. Translate the workflow into a measurement plan for the portfolio.
+
+```{.sql code-fold="true"}
+SELECT
+  COUNT(*) AS event_count,
+  COUNT(DISTINCT event_date) AS day_count,
+  ROUND(COUNT(*) / COUNT(DISTINCT event_date), 0) AS avg_events_per_day
+FROM `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`;
+```
+
+The accompanying [codebook](data/ga4-demo-codebook.md) defines the measures used in this report.
+
+## Results
+
+| Measure | Result | Interpretation |
+|---|---:|---|
+| Total events | 4,295,584 | The sample contains a large volume of recorded interactions. |
+| Days represented | 92 | The dataset covers approximately three months. |
+| Average events per day | 46,691 | Event volume is substantial enough to demonstrate daily monitoring. |
+
+The sample also includes events that represent a website journey, including page views, product views, cart activity, checkout activity, and purchases. The sequence illustrates why events should be connected to a decision path rather than reviewed as isolated totals.
+
+![Example GA4 event journey from initial content exposure through a completed action.](assets/ga4-event-journey.svg){fig-alt="GA4 event journey showing page view, view item, add to cart, begin checkout, and purchase."}
+
+## Application to the portfolio
+
+The ecommerce actions do not directly match a professional portfolio, but the measurement logic transfers well.
+
+| Demo concept | Portfolio equivalent |
+|---|---|
+| Traffic source | How visitors found the portfolio |
+| Page view | Which project or resume page was viewed |
+| Content engagement | Whether visitors stayed and continued exploring |
+| Add-to-cart or checkout step | Visit to resume, LinkedIn, or contact information |
+| Purchase | A meaningful professional inquiry or interview opportunity |
+
+### Recommended portfolio events
+
+- `page_view` for every portfolio page
+- `view_project` for individual project pages
+- `view_resume` for the resume page
+- `click_linkedin` for the LinkedIn link
+- `click_email` for the email link
+- `presentation_open` for the Reveal.js presentation
+
+## Recommendations
+
+1. **Measure the full visitor path.** Review acquisition, project views, resume visits, and contact clicks together.
+2. **Separate results by device.** A portfolio must remain easy to read and navigate on both mobile and desktop.
+3. **Prioritize high-value pages.** Feature projects that lead visitors toward the resume or professional contact actions.
+4. **Use a consistent reporting period.** A monthly review will be more useful than reacting to isolated daily changes.
+5. **Replace the demo baseline with portfolio data.** After enough traffic accumulates, update this page using the same structure and clearly report the new analysis period.
+
+## Limitations
+
+- The data represents an ecommerce website, not this portfolio.
+- The sample is historical and covers November 2020 through January 2021.
+- Google obfuscated the data, so some values are placeholders and internal consistency may be limited.
+- Event volume does not automatically indicate business success.
+- The current report demonstrates the analytical method; portfolio-specific conclusions require portfolio-specific GA4 data.
+
+## References
+
+- [Google Analytics Demo Account](https://support.google.com/analytics/answer/6367342)
+- [Google Analytics BigQuery Sample Ecommerce Dataset](https://developers.google.com/analytics/bigquery/web-ecommerce-demo-dataset)
+- [Basic Queries for Google Analytics Event Export Data](https://developers.google.com/analytics/bigquery/basic-queries)
+
+## Next phase
+
+After publication, the portfolio should be connected to its own GA4 property. Once sufficient traffic is available, this page can retain the same report structure while replacing the demo results with portfolio page, source, device, engagement, and professional-action metrics.
